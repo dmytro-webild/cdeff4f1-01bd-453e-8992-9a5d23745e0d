@@ -25,7 +25,7 @@ export default function WebAgency2Page() {
       sizing="medium"
       background="none"
       cardStyle="glass-elevated"
-      primaryButtonStyle="metallic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="medium"
     >
@@ -55,12 +55,14 @@ export default function WebAgency2Page() {
             buttonAnimation="slide-up"
             carouselPosition="right"
             leftCarouselItems={[
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp?_wi=1", imageAlt: "UI UX Design" },
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp?_wi=1", imageAlt: "UI UX Design" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "UI UX Design" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp", imageAlt: "UI UX Design" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "UI UX Design" },
             ]}
             rightCarouselItems={[
-              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp?_wi=1", imageAlt: "UI UX Design" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp", imageAlt: "UI UX Design" },
               { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-5.webp", imageAlt: "UI UX Design" },
+              { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp", imageAlt: "UI UX Design" },
             ]}
           />
         </div>
@@ -85,7 +87,6 @@ export default function WebAgency2Page() {
             description="Selected projects we've crafted."
             textboxLayout="default"
             useInvertedBackground={false}
-            animationType="slide-up"
             features={[
               { title: "Umbra", description: "Luxury design", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/project-1.webp", buttonIcon: ArrowUpRight, buttonHref: "#" },
             ]}
@@ -95,8 +96,10 @@ export default function WebAgency2Page() {
           <TestimonialCardFifteen
             testimonial="The team delivered a stunning website that exceeded our expectations."
             rating={5}
+            ratingAnimation="slide-up"
             author="— Maria Santos, CEO"
             avatars={[]}
+            avatarsAnimation="slide-up"
             useInvertedBackground={false}
           />
         </div>
@@ -104,6 +107,8 @@ export default function WebAgency2Page() {
           <FaqBase
             title="Questions?"
             description="Need help? Get in touch via WhatsApp or Email."
+            textboxLayout="default"
+            useInvertedBackground={false}
             faqs={[
               { id: "1", title: "Contact via WhatsApp", content: `Reach us at +91-${whatsappNumber}` },
               { id: "2", title: "Contact via Email", content: `Send us a message at ${email}` },
@@ -116,6 +121,7 @@ export default function WebAgency2Page() {
             tag="Get in Touch"
             title="Ready to get started?"
             description={`WhatsApp us at ${whatsappNumber} or email ${email}`}
+            useInvertedBackground={false}
             background={{ variant: "rotated-rays-animated" }}
             buttons={[{ text: "Message on WhatsApp", href: `https://wa.me/${whatsappNumber}` }, { text: "Email Us", href: `mailto:${email}` }]}
           />
