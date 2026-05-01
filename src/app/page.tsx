@@ -76,8 +76,8 @@ export default function WebAgency2Page() {
             buttons={[{ text: "All Services", href: "#services" }]}
             features={[
               { title: "SEO", description: "Optimize your reach.", bentoComponent: "marquee", centerIcon: Search, variant: "text", texts: ["Ranking", "Organic", "Traffic"] },
-              { title: "Web Development", description: "High performance builds.", bentoComponent: "media-stack", items: [] },
-              { title: "Branding", description: "Identity that resonates.", bentoComponent: "media-stack", items: [] },
+              { title: "Web Development", description: "High performance builds.", bentoComponent: "media-stack", items: [{ imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "web" }, { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp", imageAlt: "web" }, { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp", imageAlt: "web" }] },
+              { title: "Branding", description: "Identity that resonates.", bentoComponent: "media-stack", items: [{ imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp", imageAlt: "brand" }, { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-5.webp", imageAlt: "brand" }, { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-6.webp", imageAlt: "brand" }] },
             ]}
           />
         </div>
